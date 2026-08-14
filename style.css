@@ -1,1 +1,61 @@
-* { box-sizing: border-box; } body { margin: 0; min-height: 100vh; font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #0b0f19; color: #ffffff; } .hero { max-width: 900px; margin: 0 auto; padding: 140px 24px; } .eyebrow { font-size: 14px; letter-spacing: 0.2em; color: #8b9bb4; } h1 { margin: 10px 0; font-size: clamp(52px, 9vw, 90px); line-height: 1; } h2 { max-width: 750px; margin-top: 30px; font-size: clamp(25px, 4vw, 40px); line-height: 1.25; color: #c7d0df; } .intro { max-width: 650px; margin-top: 30px; font-size: 18px; line-height: 1.7; color: #8b9bb4; } .links { display: flex; gap: 16px; margin-top: 40px; } .links a { padding: 12px 20px; border: 1px solid #334155; border-radius: 8px; color: white; text-decoration: none; transition: 0.2s; } .links a:hover { background: white; color: #0b0f19; }
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family:
+    Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+  background: #0b0f19;
+  color: #ffffff;
+}
+.hero {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 140px 24px;
+}
+.eyebrow {
+  font-size: 14px;
+  letter-spacing: 0.2em;
+  color: #8b9bb4;
+}
+h1 {
+  margin: 10px 0;
+  font-size: clamp(52px, 9vw, 90px);
+  line-height: 1;
+}
+h2 {
+  max-width: 750px;
+  margin-top: 30px;
+  font-size: clamp(25px, 4vw, 40px);
+  line-height: 1.25;
+  color: #c7d0df;
+}
+.intro {
+  max-width: 650px;
+  margin-top: 30px;
+  font-size: 18px;
+  line-height: 1.7;
+  color: #8b9bb4;
+}
+.links {
+  display: flex;
+  gap: 16px;
+  margin-top: 40px;
+}
+.links a {
+  padding: 12px 20px;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  color: white;
+  text-decoration: none;
+  transition: 0.2s;
+}
+.links a:hover {
+  background: white;
+  color: #0b0f19;
+}
