@@ -1,73 +1,127 @@
 <div align="center">
 
-  <h1 style="background: linear-gradient(45deg, #00D9FF, #FF6B6B); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-size: 2.5rem; font-weight: bold; margin: 20px 0;">
-    ✨ Ashwik Sagi ✨
-  </h1>
-  <h3 style="color: #00D9FF; margin-bottom: 20px;">Full Stack Developer | Masters Graduate</h3>
-  
-  <div>
-    <img src="https://img.shields.io/badge/✨-Open%20To%20Work-0077B5?style=for-the-badge&logo=rocket&logoColor=white" alt="Open To Work"/>
-    <img src="https://komarev.com/ghpvc/?username=amisha20223&color=blueviolet&style=for-the-badge&label=Profile+Views" alt="Profile Views"/>
-  </div>
-  
-  <!-- Social Links with Hover Effects -->
-  <div style="margin: 20px 0;">
-    <a href="https://www.linkedin.com/in/ashwiksagi/">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white&labelColor=0077B5" alt="LinkedIn"/>
-    </a>
-    <a href="mailto:ashwiksagi11@gmail.com">
-      <img src="https://img.shields.io/badge/Email-1E90FF?style=flat-square&logo=gmail&logoColor=white&labelColor=1E90FF" alt="Email"/>
-    </a>
-    <a href="https://d8it4huxumps7.cloudfront.net/uploads/profileData/files/30889909/amisharajput977_67d15818117e3.pdf">
-      <img src="https://img.shields.io/badge/Resume-4682B4?style=flat-square&logo=document&logoColor=white&labelColor=4682B4" alt="Resume"/>
-    </a>
-    <a href="">
-      <img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white&labelColor=FFA116" alt="LeetCode"/>
-    </a>
-  </div>
+# 👋 Hi, I'm Ashwik Sagi
+
+### Applied AI Engineer | Agentic Systems • AI Infrastructure • Cloud-Native Engineering
+
+Building reliable AI systems that connect **LLMs, tools, data, APIs, and production infrastructure**.
+
+<br>
+
+![Profile Views](https://komarev.com/ghpvc/?username=ashwik11&color=blueviolet&style=flat-square&label=Profile+Views)
+![Building in Public](https://img.shields.io/badge/Building-In%20Public-0077B5?style=flat-square)
+
+<br>
+
+<a href="https://www.linkedin.com/in/ashwiksagi/">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:ashwiksagi11@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+<a href="https://ashwik11.github.io">
+  <img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=github&logoColor=white" alt="Portfolio"/>
+</a>
+
 </div>
 
 ---
 
 ## 🚀 About Me
 
-<!-- Female programmer GIF -->
-<img align="right" alt="Coding" width="200" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExYTd5c2hvM2w5ZXp4eGE4bHhrcGM2cmxwb3c4dTYxZTY3b2d3bm5rdiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/66M6ZwJkTLYikvhrqZ/giphy.gif"/>
+I'm a **Software Engineer focused on Applied AI**, currently working on agentic automation, AI infrastructure, retrieval systems, evaluation, and cloud-native engineering.
 
-Recent **Masters graduate** with expertise in full-stack web development, specializing in modern JavaScript frameworks and backend technologies. Passionate about building scalable web applications and solving complex problems.
+My interests sit at the intersection of **AI research and production software engineering** — especially building AI systems that can reason, retrieve evidence, use tools, execute workflows, and operate reliably in real-world environments.
 
-- 🔧 **Tech Stack:** React, Next.js, Node.js, TypeScript, Python
-- 🎯 **Focus:** Full-stack development with emphasis on user experience
-- 🌱 **Currently:** Actively seeking full-time opportunities in web development
-- ⚡ **Interests:** Problem-solving on LeetCode, HackerRank
-- 💡 **Fun Fact:** I love turning coffee into code! ☕→💻
+- 💼 **Currently:** Software Engineer – Applied AI & Network Automation
+- 🤖 **Building:** Agentic AI systems, multi-agent workflows, RAG/retrieval, and AI automation
+- 🔬 **Interested In:** AI evaluation, reliable tool-using agents, AI safety, and LLM observability
+- ⚙️ **Engineering:** Python, FastAPI, PostgreSQL, APIs, distributed systems, and backend infrastructure
+- ☁️ **Infrastructure:** Kubernetes, OpenShift, Docker, AWS, CI/CD
+- 🎓 **MS:** Robotics & Autonomous Systems — Artificial Intelligence, Arizona State University
+- 📚 **DBA:** Applied Artificial Intelligence, Belhaven University
+- 🌱 **Currently Exploring:** Production agent architectures, AI-native software engineering, evaluation systems, and applied AI research
+- 🛠️ **Goal:** Build, learn, experiment, and publish something useful consistently
+
+---
+
+## 🧠 Areas of Focus
+
+```text
+Agentic AI Systems       → LLM agents, tool use, orchestration, workflows
+Retrieval & Grounding    → RAG, search, PostgreSQL, structured retrieval
+AI Evaluation            → Reliability, observability, failure analysis
+Backend Engineering      → Python, FastAPI, REST APIs, async systems
+AI Infrastructure        → Kubernetes, OpenShift, Docker, cloud platforms
+Applied AI Research      → AI safety, synthetic media, computer vision
+```
 
 ---
 
 ## 🛠️ Technical Skills
 
-### Frontend
+### AI & Machine Learning
 
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 
-### Backend & Database
+**Agentic Workflows • RAG • LLM Applications • Model Evaluation • NLP • Computer Vision**
 
+### Backend & Data
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=java&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-### Tools & Platforms
+**REST APIs • JSONB • Async Processing • Retrieval Systems • Distributed Systems**
 
+### Cloud & Infrastructure
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Red Hat OpenShift](https://img.shields.io/badge/OpenShift-EE0000?style=flat-square&logo=redhatopenshift&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+
+**Kubernetes • OpenShift • Docker • AWS • CI/CD • Infrastructure Automation**
+
+---
+
+## 🎓 Education
+
+### Doctor of Business Administration — Applied Artificial Intelligence
+
+**Belhaven University**
+
+Research and applied work focused on artificial intelligence, product-oriented thinking, AI systems, and real-world applications.
+
+### Master of Science — Robotics & Autonomous Systems
+
+**Artificial Intelligence Specialization — Arizona State University**
+
+Graduate study spanning artificial intelligence, machine learning, algorithms, large-scale data processing, cloud computing, and engineering systems.
+
+---
+
+## 🔬 Research Interests
+
+I'm particularly interested in:
+
+- Reliable and controllable AI agents
+- Evaluation of tool-using LLM systems
+- Agent observability and failure analysis
+- Retrieval-augmented AI systems
+- AI safety and trustworthy AI
+- Synthetic-media and deepfake detection
+- Computer vision
+- Human-AI and autonomous-system interaction
+- Production infrastructure for AI workloads
 
 ---
 
@@ -87,24 +141,66 @@ Personal portfolio showcasing projects and technical skills
 - **Tech:** TypeScript, React, CSS3
 - **Features:** Interactive design, project showcase, contact form
 
+---
+
+## 🚧 What I'm Building Now
+
+This GitHub is my public engineering workspace.
+
+I'm using it to document my progress across:
+
+```text
+AI Agents
+├── Tool-using agents
+├── Multi-agent workflows
+├── MCP integrations
+└── Agent evaluation
+
+Applied AI
+├── RAG & retrieval
+├── LLM applications
+├── AI evaluation
+└── AI safety experiments
+
+Software Engineering
+├── Python
+├── FastAPI
+├── System design
+└── Distributed systems
+
+Infrastructure
+├── Docker
+├── Kubernetes
+├── Cloud
+└── Observability
+```
+
+Expect experiments, engineering notes, prototypes, research implementations, and progressively larger projects.
+
+---
+
 ## 💫 Let's Connect
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00D9FF&background=00000000&center=true&vCenter=true&width=600&lines=I'm+always+interested+in+new+opportunities!;Let's+collaborate+on+exciting+projects!;Feel+free+to+reach+out+anytime!" alt="Connect Message" />
-</div>
 
-<div align="center" style="margin: 20px 0;">
-  <a href="mailto:ashwiksagi11@gmail.com">
-    <img src="https://img.shields.io/badge/📧-Email-1E90FF?style=for-the-badge&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://www.linkedin.com/in/ashwiksagi/">
-    <img src="https://img.shields.io/badge/💼-LinkedIn-0077B5?style=for-the-badge&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="">
-    <img src="https://img.shields.io/badge/🧩-LeetCode-FFA116?style=for-the-badge&logoColor=white" alt="LeetCode"/>
-  </a>
-</div>
+I'm always interested in discussing **Applied AI, agentic systems, AI infrastructure, research, and interesting engineering problems.**
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer&text=Thanks%20for%20visiting!&fontSize=16&fontColor=ffffff&animation=twinkling" alt="Footer"/>
+<br>
+
+<a href="mailto:ashwiksagi11@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Ashwik%20Sagi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
+<a href="https://www.linkedin.com/in/ashwiksagi/">
+  <img src="https://img.shields.io/badge/LinkedIn-Ashwik%20Sagi-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
+<a href="https://ashwik11.github.io">
+  <img src="https://img.shields.io/badge/Portfolio-ashwik11.github.io-000000?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio"/>
+</a>
+
+<br><br>
+
+### Build. Learn. Evaluate. Improve. 🚀
+
 </div>
