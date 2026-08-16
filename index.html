@@ -2,31 +2,641 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <title>Ashwik Sagi | Applied AI Engineer</title>
+
     <meta
       name="description"
-      content="Portfolio of Ashwik Sagi — Applied AI Engineer working on agentic systems, AI infrastructure, retrieval, evaluation, and cloud-native software."
+      content="Ashwik Sagi — Applied AI Engineer building agentic systems, AI infrastructure, retrieval systems, and cloud-native software."
     />
+
     <link rel="stylesheet" href="style.css" />
   </head>
+
   <body>
-    <main class="hero">
-      <p class="eyebrow">HELLO, I'M</p>
-      <h1>Ashwik Sagi</h1>
-      <h2>
-        Applied AI Engineer building agentic systems and production AI
-        infrastructure.
-      </h2>
-      <p class="intro">
-        I work across applied AI, backend engineering, retrieval systems, AI
-        evaluation, and cloud-native infrastructure.
-      </p>
-      <div class="links">
-        <a href="https://github.com/ashwik11"> GitHub </a>
-        <a href="https://www.linkedin.com/in/ashwiksagi/"> LinkedIn </a>
+    <!-- Navigation -->
+    <header class="navbar">
+      <div class="nav-container">
+        <a href="#" class="brand" data-tab-link="about"> AS. </a>
+
+        <nav class="nav-links">
+          <button class="nav-link active" data-tab="about">About</button>
+
+          <button class="nav-link" data-tab="experience">Experience</button>
+
+          <button class="nav-link" data-tab="projects">Projects</button>
+
+          <button class="nav-link" data-tab="education">Education</button>
+
+          <button class="nav-link" data-tab="contact">Contact</button>
+        </nav>
       </div>
+    </header>
+
+    <main class="container">
+      <!-- Hero -->
+      <section class="hero">
+        <p class="eyebrow">HELLO, I'M</p>
+
+        <h1>Ashwik Sagi</h1>
+
+        <h2>
+          Applied AI Engineer building
+          <span>agentic systems</span>, intelligent automation, and production
+          AI infrastructure.
+        </h2>
+
+        <p class="hero-description">
+          I work at the intersection of artificial intelligence, backend
+          engineering, retrieval systems, evaluation, and cloud-native
+          infrastructure.
+        </p>
+
+        <div class="hero-tags">
+          <span>Applied AI</span>
+          <span>AI Agents</span>
+          <span>Python</span>
+          <span>FastAPI</span>
+          <span>RAG</span>
+          <span>Kubernetes</span>
+        </div>
+
+        <div class="hero-actions">
+          <button class="primary-button" data-tab-button="projects">
+            View My Work
+          </button>
+
+          <a
+            class="secondary-button"
+            href="https://github.com/ashwik11"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub →
+          </a>
+        </div>
+      </section>
+
+      <!-- TAB CONTENT -->
+      <section class="tabs-container">
+        <!-- ABOUT -->
+        <div id="about" class="tab-panel active">
+          <div class="section-heading">
+            <p class="section-number">01</p>
+
+            <div>
+              <h3>About Me</h3>
+              <p>Engineer, builder, and Applied AI researcher.</p>
+            </div>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                I'm a software engineer focused on building production-grade
+                Applied AI systems.
+              </p>
+
+              <p>
+                My work spans agentic automation, LLM-powered workflows,
+                retrieval and grounding, backend services, observability,
+                distributed systems, and cloud-native infrastructure.
+              </p>
+
+              <p>
+                I'm particularly interested in AI systems that don't just
+                generate text, but can retrieve evidence, interact with tools,
+                reason across multiple steps, and execute useful workflows
+                reliably.
+              </p>
+
+              <p>
+                My longer-term interests include reliable tool-using agents, AI
+                evaluation, AI safety, retrieval systems, and AI-native software
+                engineering.
+              </p>
+            </div>
+
+            <div class="focus-card">
+              <p class="card-label">CURRENT FOCUS</p>
+
+              <ul>
+                <li>Agentic AI Systems</li>
+                <li>Tool-Using Agents</li>
+                <li>RAG & Retrieval</li>
+                <li>AI Evaluation</li>
+                <li>LLM Observability</li>
+                <li>Cloud-Native AI Infrastructure</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="skills-section">
+            <h4>Core Technologies</h4>
+
+            <div class="skill-groups">
+              <div class="skill-group">
+                <p>AI / ML</p>
+
+                <div class="skill-list">
+                  <span>PyTorch</span>
+                  <span>TensorFlow</span>
+                  <span>Hugging Face</span>
+                  <span>scikit-learn</span>
+                  <span>RAG</span>
+                  <span>LLM Agents</span>
+                </div>
+              </div>
+
+              <div class="skill-group">
+                <p>Backend & Data</p>
+
+                <div class="skill-list">
+                  <span>Python</span>
+                  <span>FastAPI</span>
+                  <span>REST APIs</span>
+                  <span>PostgreSQL</span>
+                  <span>JSONB</span>
+                  <span>MongoDB</span>
+                </div>
+              </div>
+
+              <div class="skill-group">
+                <p>Cloud & Infrastructure</p>
+
+                <div class="skill-list">
+                  <span>AWS</span>
+                  <span>Kubernetes</span>
+                  <span>OpenShift</span>
+                  <span>Docker</span>
+                  <span>Terraform</span>
+                  <span>CI/CD</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- EXPERIENCE -->
+        <div id="experience" class="tab-panel">
+          <div class="section-heading">
+            <p class="section-number">02</p>
+
+            <div>
+              <h3>Experience</h3>
+              <p>
+                Building software across AI, cloud, backend, research, and
+                distributed systems.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline">
+            <!-- Verizon -->
+            <article class="experience-card">
+              <div class="experience-header">
+                <div>
+                  <h4>Software Engineer</h4>
+
+                  <p class="company">Verizon</p>
+                </div>
+
+                <p class="date">Apr 2025 — Present</p>
+              </div>
+
+              <p class="role-focus">
+                Applied AI • Network Automation • AI Infrastructure
+              </p>
+
+              <ul>
+                <li>
+                  Building AI agent infrastructure using Python, Claude Agent
+                  SDK, and automation frameworks for multi-step engineering
+                  workflows.
+                </li>
+
+                <li>
+                  Designed agent orchestration and AI workloads running across
+                  Kubernetes and OpenShift.
+                </li>
+
+                <li>
+                  Built retrieval systems over 2,800+ automation assets using
+                  PostgreSQL, JSONB, full-text search, and GIN indexing.
+                </li>
+
+                <li>
+                  Developed AI observability and evaluation infrastructure for
+                  tracking usage, cost, workflow behavior, and reliability.
+                </li>
+
+                <li>
+                  Built tool-integrated workflows connecting AI agents with
+                  APIs, network data, engineering tools, and automation systems.
+                </li>
+              </ul>
+            </article>
+
+            <!-- Amazon -->
+            <article class="experience-card">
+              <div class="experience-header">
+                <div>
+                  <h4>Software Development Engineer Intern</h4>
+
+                  <p class="company">Amazon</p>
+                </div>
+
+                <p class="date">May 2022 — Aug 2022</p>
+              </div>
+
+              <p class="role-focus">
+                Backend Engineering • AWS • Personalization
+              </p>
+
+              <ul>
+                <li>
+                  Developed a personalization proof-of-concept supporting
+                  real-time customer experiences.
+                </li>
+
+                <li>
+                  Built event-driven backend workflows using AWS Lambda, SQS,
+                  API Gateway, and DynamoDB.
+                </li>
+
+                <li>
+                  Designed scalable data ingestion and persistence workflows for
+                  personalization.
+                </li>
+
+                <li>
+                  Improved data retrieval performance by 40% while reducing
+                  infrastructure cost by 30% through architecture and data-model
+                  optimization.
+                </li>
+              </ul>
+            </article>
+
+            <!-- ASU -->
+            <article class="experience-card">
+              <div class="experience-header">
+                <div>
+                  <h4>Software Engineer</h4>
+
+                  <p class="company">Arizona State University</p>
+                </div>
+
+                <p class="date">Aug 2022 — May 2023</p>
+              </div>
+
+              <p class="role-focus">Computer Science • Engineering Education</p>
+
+              <ul>
+                <li>
+                  Supported 500+ students across Data Structures, Algorithms,
+                  Python, Java, SQL, and databases.
+                </li>
+
+                <li>
+                  Guided students through debugging, object-oriented
+                  programming, recursion, complexity analysis, and software
+                  design.
+                </li>
+
+                <li>
+                  Reviewed projects for code quality, modularity, Git usage, and
+                  database design.
+                </li>
+              </ul>
+            </article>
+
+            <!-- TCS -->
+            <article class="experience-card">
+              <div class="experience-header">
+                <div>
+                  <h4>Front End Developer</h4>
+
+                  <p class="company">Tata Consultancy Services</p>
+                </div>
+
+                <p class="date">Aug 2020 — Jul 2021</p>
+              </div>
+
+              <p class="role-focus">Web Engineering • APIs • DevOps</p>
+
+              <ul>
+                <li>
+                  Developed REST APIs and dashboard functionality using Node.js.
+                </li>
+
+                <li>
+                  Automated deployment processes using Jenkins, Docker, and
+                  Terraform.
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+        <!-- PROJECTS -->
+        <div id="projects" class="tab-panel">
+          <div class="section-heading">
+            <p class="section-number">03</p>
+
+            <div>
+              <h3>Projects</h3>
+
+              <p>
+                Research, AI, backend systems, and things I'm building publicly.
+              </p>
+            </div>
+          </div>
+
+          <div class="project-grid">
+            <!-- Deepfake -->
+            <article class="project-card">
+              <p class="project-type">AI / COMPUTER VISION</p>
+
+              <h4>Deepfake Detection & Forensic Video Verification</h4>
+
+              <p>
+                Computer vision system for identifying manipulated video using
+                facial landmarks, CNN-based feature extraction, behavioral
+                signals, and human-in-the-loop verification.
+              </p>
+
+              <div class="project-tags">
+                <span>Computer Vision</span>
+                <span>CNN</span>
+                <span>Deepfake Detection</span>
+                <span>Python</span>
+              </div>
+            </article>
+
+            <!-- Heart Rate -->
+            <article class="project-card">
+              <p class="project-type">AI / SIGNAL PROCESSING</p>
+
+              <h4>Real-Time Heart Rate Estimation from Facial Video</h4>
+
+              <p>
+                Non-contact physiological monitoring system extracting
+                blood-volume pulse signals from facial video using computer
+                vision and signal-processing techniques.
+              </p>
+
+              <div class="project-tags">
+                <span>Computer Vision</span>
+                <span>FFT</span>
+                <span>PCA</span>
+                <span>Machine Learning</span>
+              </div>
+            </article>
+
+            <!-- API -->
+            <article class="project-card">
+              <p class="project-type">BACKEND / DISTRIBUTED SYSTEMS</p>
+
+              <h4>Scalable Real-Time Data Processing API</h4>
+
+              <p>
+                High-performance Python API for streaming analytics with
+                asynchronous processing, fault-tolerant execution, and
+                cloud-based architecture.
+              </p>
+
+              <div class="project-tags">
+                <span>Python</span>
+                <span>FastAPI</span>
+                <span>gRPC</span>
+                <span>AWS SQS</span>
+              </div>
+            </article>
+
+            <!-- Hiring ML -->
+            <article class="project-card">
+              <p class="project-type">APPLIED ML</p>
+
+              <h4>ML-Powered Hiring System</h4>
+
+              <p>
+                ML ranking API using NLP-driven candidate scoring, asynchronous
+                processing, and cloud-native deployment.
+              </p>
+
+              <div class="project-tags">
+                <span>NLP</span>
+                <span>Python</span>
+                <span>AWS</span>
+                <span>Machine Learning</span>
+              </div>
+            </article>
+
+            <!-- Portfolio -->
+            <article class="project-card">
+              <p class="project-type">BUILDING IN PUBLIC</p>
+
+              <h4>Personal Engineering Portfolio</h4>
+
+              <p>
+                This website and GitHub profile are becoming my public workspace
+                for Applied AI projects, engineering experiments, research
+                implementations, and technical notes.
+              </p>
+
+              <div class="project-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>GitHub Pages</span>
+              </div>
+
+              <a
+                href="https://github.com/ashwik11"
+                class="project-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View GitHub →
+              </a>
+            </article>
+
+            <!-- Future placeholder -->
+            <article class="project-card future-project">
+              <p class="project-type">NEXT PROJECT</p>
+
+              <h4>More coming soon.</h4>
+
+              <p>
+                I'm continuously adding new work around AI agents, evaluation
+                systems, RAG, infrastructure, and applied AI research.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <!-- EDUCATION -->
+        <div id="education" class="tab-panel">
+          <div class="section-heading">
+            <p class="section-number">04</p>
+
+            <div>
+              <h3>Education</h3>
+              <p>Engineering, AI, and applied research.</p>
+            </div>
+          </div>
+
+          <div class="education-grid">
+            <article class="education-card">
+              <p class="education-status">GRADUATE</p>
+
+              <h4>Master of Science</h4>
+
+              <h5>Robotics & Autonomous Systems</h5>
+
+              <p class="education-specialization">
+                Artificial Intelligence Specialization
+              </p>
+
+              <p class="school">Arizona State University</p>
+
+              <p class="education-description">
+                Graduate work spanning artificial intelligence, statistical
+                machine learning, algorithms, large-scale data processing, cloud
+                computing, and engineering systems.
+              </p>
+            </article>
+
+            <article class="education-card">
+              <p class="education-status">CURRENT</p>
+
+              <h4>Doctor of Business Administration</h4>
+
+              <h5>Applied Artificial Intelligence</h5>
+
+              <p class="school">Belhaven University</p>
+
+              <p class="education-description">
+                Continuing interdisciplinary work across artificial
+                intelligence, technology, applied research, business strategy,
+                and real-world AI systems.
+              </p>
+            </article>
+          </div>
+
+          <div class="certifications">
+            <h4>Certifications & Programs</h4>
+
+            <div class="certification-list">
+              <div>
+                Google Cloud Certified
+                <span>Generative AI Leader</span>
+              </div>
+
+              <div>
+                Cisco
+                <span>AI Technical Practitioner</span>
+              </div>
+
+              <div>
+                AWS / Udacity
+                <span>AI & ML Scholars — Agent Developer</span>
+              </div>
+
+              <div>
+                Post Graduate Program
+                <span>Artificial Intelligence & Machine Learning</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CONTACT -->
+        <div id="contact" class="tab-panel">
+          <div class="section-heading">
+            <p class="section-number">05</p>
+
+            <div>
+              <h3>Let's Connect</h3>
+
+              <p>
+                Interested in Applied AI, agent systems, research, or
+                engineering?
+              </p>
+            </div>
+          </div>
+
+          <div class="contact-layout">
+            <div class="contact-intro">
+              <h4>Let's build something interesting.</h4>
+
+              <p>
+                I'm always interested in connecting with engineers, researchers,
+                founders, and teams working on meaningful AI and software
+                engineering problems.
+              </p>
+            </div>
+
+            <div class="contact-links">
+              <a href="mailto:ashwiksagi11@gmail.com">
+                <span class="contact-label">EMAIL</span>
+
+                <strong> ashwiksagi11@gmail.com </strong>
+
+                <span>→</span>
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/ashwiksagi/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="contact-label">LINKEDIN</span>
+
+                <strong> linkedin.com/in/ashwiksagi </strong>
+
+                <span>→</span>
+              </a>
+
+              <a
+                href="https://github.com/ashwik11"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="contact-label">GITHUB</span>
+
+                <strong> github.com/ashwik11 </strong>
+
+                <span>→</span>
+              </a>
+
+              <a
+                href="https://ashwik11.github.io"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="contact-label">PORTFOLIO</span>
+
+                <strong> ashwik11.github.io </strong>
+
+                <span>→</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
+
+    <footer>
+      <div class="footer-content">
+        <p>© 2026 Ashwik Sagi</p>
+
+        <p>Built with HTML, CSS & JavaScript.</p>
+      </div>
+    </footer>
+
     <script src="script.js"></script>
   </body>
 </html>
